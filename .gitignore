@@ -1,0 +1,26 @@
+# Environments
+venv/
+env/
+ENV/
+.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Testing & Linting
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Database & Logs
+jobs.db
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
